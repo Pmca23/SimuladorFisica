@@ -1,0 +1,14 @@
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\bin\Debug\net8.0\SimuladorFisica.exe
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\bin\Debug\net8.0\SimuladorFisica.deps.json
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\bin\Debug\net8.0\SimuladorFisica.runtimeconfig.json
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\bin\Debug\net8.0\SimuladorFisica.dll
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\bin\Debug\net8.0\SimuladorFisica.pdb
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.AssemblyInfoInputs.cache
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.AssemblyInfo.cs
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.csproj.CoreCompileInputs.cache
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.dll
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\refint\SimuladorFisica.dll
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.pdb
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\SimuladorFisica.genruntimeconfig.cache
+C:\Users\pmca1\Desktop\SimuladorFisica\SimuladorFisica\obj\Debug\net8.0\ref\SimuladorFisica.dll
